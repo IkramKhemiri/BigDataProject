@@ -178,23 +178,6 @@ Feel free to reach out to me on any of my socials below if you have any issues e
 - [ ] Use secondary databases instead of csv files
 - [ ] Mock webhook/API architecture for Kafka producer
 
-## Authors
-
-Contributors names and contact info
-
-*Abraham Audu*
-
-* GitHub - [@the_abrahamaudu](https://github.com/theabrahamaudu)
-* X (formerly Twitter) - [@the_abrahamaudu](https://x.com/the_abrahamaudu)
-* LinkedIn - [@theabrahamaudu](https://www.linkedin.com/in/theabrahamaudu/)
-* Instagram - [@the_abrahamaudu](https://www.instagram.com/the_abrahamaudu/)
-* YouTube - [@DataCodePy](https://www.youtube.com/@DataCodePy)
-
-## Version History
-
-* See [commit change](https://github.com/theabrahamaudu/sales-pipeline-kafka-spark/commits/main)
-* See [release history](https://github.com/theabrahamaudu/sales-pipeline-kafka-spark/releases)
-
 ## Acknowledgments
 
 * This project was inspired by DataMaking channel on YouTube
